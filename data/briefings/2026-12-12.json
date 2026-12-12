@@ -1,0 +1,176 @@
+{
+  "data": "2026-12-12",
+  "fatos": {
+    "avisos": [
+      "O eixo de crescimento vem do IBC-Br, publicado com 45 a 60 dias de defasagem: o mês de referência do regime é sempre anterior ao mês corrente."
+    ],
+    "data": "2026-12-12",
+    "divulgacoes_anteriores": [
+      {
+        "consenso": "5,30",
+        "consenso_apurado_em": "07/10/2026",
+        "desvios_padrao": "0,5",
+        "dias_sem_mudanca": 23,
+        "divulgado_em": "30/10/2026",
+        "par": "desocupacao",
+        "realizado": "5,20",
+        "realizado_ja_revisado": true,
+        "referencia": "setembro de 2026",
+        "surpresa": "-0,10 p.p."
+      },
+      {
+        "consenso": "0,26",
+        "consenso_apurado_em": "11/11/2026",
+        "desvios_padrao": "1,2",
+        "dias_sem_mudanca": 1,
+        "divulgado_em": "12/11/2026",
+        "par": "ipca",
+        "realizado": "0,14",
+        "realizado_ja_revisado": true,
+        "referencia": "outubro de 2026",
+        "surpresa": "-0,12 p.p."
+      },
+      {
+        "consenso": "5,20",
+        "consenso_apurado_em": "06/11/2026",
+        "desvios_padrao": "0,5",
+        "dias_sem_mudanca": 21,
+        "divulgado_em": "27/11/2026",
+        "par": "desocupacao",
+        "realizado": "5,10",
+        "realizado_ja_revisado": false,
+        "referencia": "outubro de 2026",
+        "surpresa": "-0,10 p.p."
+      },
+      {
+        "consenso": "1,43",
+        "consenso_apurado_em": "01/12/2026",
+        "desvios_padrao": "0,8",
+        "dias_sem_mudanca": 1,
+        "divulgado_em": "02/12/2026",
+        "par": "pib",
+        "realizado": "1,07",
+        "realizado_ja_revisado": false,
+        "referencia": "julho de 2026",
+        "surpresa": "-0,36 p.p."
+      }
+    ],
+    "divulgacoes_do_dia": [
+      {
+        "consenso": "0,36",
+        "consenso_apurado_em": "04/12/2026",
+        "desvios_padrao": "0,0",
+        "dias_sem_mudanca": 7,
+        "divulgado_em": "11/12/2026",
+        "par": "ipca",
+        "realizado": "0,36",
+        "realizado_ja_revisado": false,
+        "referencia": "novembro de 2026",
+        "surpresa": "+0,00 p.p."
+      }
+    ],
+    "numeros_permitidos": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "7",
+      "01",
+      "02",
+      "04",
+      "06",
+      "07",
+      "10",
+      "11",
+      "12",
+      "21",
+      "23",
+      "27",
+      "29",
+      "30",
+      "36",
+      "45",
+      "60",
+      "0,0",
+      "0,5",
+      "0,8",
+      "1,2",
+      "1,7",
+      "4,6",
+      "5,3",
+      "0,00",
+      "0,10",
+      "0,12",
+      "0,14",
+      "0,26",
+      "0,36",
+      "1,07",
+      "1,43",
+      "2026",
+      "2027",
+      "5,10",
+      "5,20",
+      "5,30"
+    ],
+    "proximas_divulgacoes": [
+      {
+        "divulgacao": "29/12/2026",
+        "pesquisa": "Pesquisa Nacional por Amostra de Domicílios Contínua Mensal",
+        "referencia": "novembro de 2026"
+      },
+      {
+        "divulgacao": "07/01/2027",
+        "pesquisa": "Pesquisa Industrial Mensal: Produção Física - Brasil",
+        "referencia": "novembro de 2026"
+      },
+      {
+        "divulgacao": "12/01/2027",
+        "pesquisa": "Índice Nacional de Preços ao Consumidor Amplo",
+        "referencia": "dezembro de 2026"
+      }
+    ],
+    "regime": {
+      "corte_de_crescimento": "0,0",
+      "corte_de_inflacao": "5,3",
+      "crescimento": "-1,7%",
+      "desde": "setembro de 2026",
+      "inflacao": "4,6%",
+      "meses_esperando_confirmacao": 0,
+      "meses_no_quadrante": 2,
+      "meses_para_confirmar": 3,
+      "quadrante": "Desaceleração",
+      "referencia": "outubro de 2026",
+      "virada_pendente": null
+    },
+    "replay": false,
+    "validacao": {
+      "corte_de_crescimento": "zero",
+      "defasagem_no_pico": "+4",
+      "defasagem_no_vale": "+3",
+      "fracao_da_janela_com_sinal": "36%",
+      "persistencia_em_meses": 3,
+      "recessoes_avaliadas": 3,
+      "recessoes_detectadas": 3
+    },
+    "versao": 1
+  },
+  "gerado_em": "2026-12-12T06:01:09+00:00",
+  "gerador": "modelo",
+  "modelo": null,
+  "motivo": "caminho do modelo de linguagem desligado — sem chave no ambiente",
+  "mudancas": {
+    "divulgacoes": [
+      "ipca novembro de 2026"
+    ],
+    "houve": true,
+    "pendencia_mudou": false,
+    "primeiro": false,
+    "quadrante_anterior": "Desaceleração",
+    "quadrante_mudou": false,
+    "referencia_avancou": true
+  },
+  "replay": false,
+  "texto": "**IPCA, referência novembro de 2026: 0,36 contra consenso de 0,36.** O número saiu acima do que o consenso projetava. Surpresa de +0,00 p.p., 0,0× o desvio padrão histórico do par — dentro da faixa de rotina. O consenso usado é a apuração do Focus de 04/12/2026, a última antes da divulgação de 11/12/2026; ele estava parado havia 7 dias.\n\n**Regime: Desaceleração desde setembro de 2026 (2 meses).** Na referência de outubro de 2026, o eixo de crescimento está em -1,7% contra corte em 0,0, e o de inflação em 4,6% contra corte em 5,3. Nenhuma virada esperando confirmação.\n\n**O sinal acompanha, não antecipa.** Contra a datação do CODACE, esta configuração — corte em zero, persistência de 3 meses — entra em contração com defasagem mediana de +4 meses e sai com +3, e fica ligada em 36% dos meses da janela avaliada.\n\n**No calendário:** Pesquisa Nacional por Amostra de Domicílios Contínua Mensal em 29/12/2026 (referência novembro de 2026); Pesquisa Industrial Mensal: Produção Física - Brasil em 07/01/2027 (referência novembro de 2026); Índice Nacional de Preços ao Consumidor Amplo em 12/01/2027 (referência dezembro de 2026).\n\n**Ressalvas.** O eixo de crescimento vem do IBC-Br, publicado com 45 a 60 dias de defasagem: o mês de referência do regime é sempre anterior ao mês corrente.",
+  "versao": 1
+}
